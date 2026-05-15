@@ -1,0 +1,22 @@
+{
+  "name": "edlive-debate-platform",
+  "version": "1.0.0",
+  "description": "Ekosistem Pembelajaran Publik Berbasis Konflik Gagasan",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/css/styles.css -o ./dist/styles.css --watch",
+    "build": "npx tailwindcss -i ./src/css/styles.css -o ./dist/styles.css --minify",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "keywords": [
+    "debate",
+    "live-streaming",
+    "education",
+    "public-discussion"
+  ],
+  "author": "edLive Team",
+  "license": "MIT"
+}
